@@ -1,0 +1,8 @@
+order_id,customer,item,quantity,delivery_date,status
+1001,Customer 01,Sourdough loaf,2,2026-12-09,Pending
+1002,Customer 02,Croissant,6,2026-12-09,Pending
+1003,Customer 03,Blueberry muffin,4,2026-12-09,Pending
+1003,Customer 03,Blueberry muffin,4,2026-12-09,Pending
+1004,Customer 04,Baguette,3,2026-12-10,Pending
+1005,Customer 05,Rye bread,0,2026-12-10,Pending
+1006,Customer 06,Cinnamon roll,5,2026-12-10,Pending
